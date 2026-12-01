@@ -1,0 +1,17 @@
+/* YOUR DESIGN CONTROLS: change these values to restyle the entire portfolio. */
+:root {
+  --accent: #245cf5;
+  --accent-hover: #1748d1;
+  --accent-soft: #eef3ff;
+  --ink: #111a30;
+  --muted: #58657c;
+  --background: #ffffff;
+  --surface: #f7f9fd;
+  --border: #e3e8f0;
+  --font: 'Segoe UI', Arial, sans-serif;
+  --heading-font: 'Segoe UI', Arial, sans-serif;
+  --content-width: 1180px;
+  --card-radius: 18px;
+  --button-radius: 9px;
+  --section-space: 100px;
+}
