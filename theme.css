@@ -1,17 +1,18 @@
-/* YOUR DESIGN CONTROLS: change these values to restyle the entire portfolio. */
+/* DESIGN CONTROLS: change these to restyle the whole site. */
+@font-face { font-family: 'Inter Tight'; src: url('assets/fonts/InterTight.woff2') format('woff2'); font-weight: 400 800; font-display: swap; }
+@font-face { font-family: 'JetBrains Mono'; src: url('assets/fonts/JetBrainsMono.woff2') format('woff2'); font-weight: 500; font-display: swap; }
+
 :root {
-  --accent: #245cf5;
-  --accent-hover: #1748d1;
-  --accent-soft: #eef3ff;
-  --ink: #111a30;
-  --muted: #58657c;
-  --background: #ffffff;
-  --surface: #f7f9fd;
-  --border: #e3e8f0;
-  --font: 'Segoe UI', Arial, sans-serif;
-  --heading-font: 'Segoe UI', Arial, sans-serif;
-  --content-width: 1180px;
-  --card-radius: 18px;
-  --button-radius: 9px;
-  --section-space: 100px;
+  --accent: #ff4f12;          /* the one accent colour */
+  --accent-deep: #c83a08;
+  --ink: #0b0b0a;
+  --muted: #8a8780;
+  --bg: #fbfaf6;              /* warm off-white */
+  --band: #ebeae6;            /* warm grey sections */
+  --card: #f4f3ef;
+  --line: #dcdad4;
+  --font: 'Inter Tight', 'Helvetica Neue', Arial, sans-serif;
+  --mono: 'JetBrains Mono', ui-monospace, Menlo, monospace;
+  --pad: 16px;                /* outer page gutter, like the reference */
+  --r: 6px;                   /* corner radius */
 }

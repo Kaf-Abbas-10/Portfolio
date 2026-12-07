@@ -1,43 +1,99 @@
-// EDIT THIS FILE to update your portfolio. Add projects by copying an existing entry.
+// EDIT THIS FILE to update the portfolio. Content follows the Dec 2026 résumé.
 window.PORTFOLIO = {
   profile: {
-    name: 'Kaf Abbas', role: 'AI / ML Engineer',
-    availability: 'Open to freelance projects & full-time roles',
-    headline: ['Intelligent systems.', 'Thoughtfully engineered.'],
-    intro: 'I build practical AI applications, computer vision experiences, and GPU-accelerated systems — from the first experiment to a usable product.',
-    email: 'kafabbas24@gmail.com', github: 'https://github.com/Kaf-Abbas-10',
-    linkedin: '', upwork: 'https://www.upwork.com/freelancers/kafa', resume: 'assets/Kaf-Abbas-Resume.pdf',
-    about: 'I’m Kaf, an AI/ML engineer who enjoys the work between an interesting idea and a system people can actually use. My experience spans generative AI, computer vision, data pipelines, and CUDA performance optimization.',
-    aboutExtra: 'I bring the same mindset to each: understand the problem, build a clear baseline, and evaluate what improves. I’m open to joining a team full-time or helping clients deliver a focused project.',
-    education: 'BS Computer Science · FAST, NUCES · Pakistan'
+    name: 'Kaf Abbas',
+    role: 'Software Engineer, AI/ML',
+    email: 'kafabbas24@gmail.com',
+    github: 'https://github.com/Kaf-Abbas-10',
+    linkedin: '',   // add the LinkedIn URL to show the link
+    leetcode: '',   // add the LeetCode URL to show the link
+    resume: 'assets/Kaf-Abbas-Resume.pdf',
+    location: 'Pakistan · Remote',
+    timezone: 'Asia/Karachi',
+    education: { degree: 'BS Computer Science', school: 'FAST, NUCES', place: 'Pakistan', dates: '2018 – 2022' }
   },
-  expertise: [
-    { title: 'Applied AI & agents', description: 'Knowledge-grounded assistants, document workflows, and research agents with clear human review points.', skills: ['Python', 'LangGraph', 'RAG', 'FastAPI', 'Vector databases'] },
-    { title: 'Computer vision', description: 'Image and video processing, face landmarks, interactive visual effects, and multimodal evaluation.', skills: ['OpenCV', 'MediaPipe', 'NumPy', 'VLM evaluation'] },
-    { title: 'GPU & parallel computing', description: 'CUDA kernels, memory optimization, parallel workloads, and CPU-to-GPU benchmarking.', skills: ['CUDA C/C++', 'OpenCL', 'OpenMP', 'MPI'] }
-  ],
+
+  // Scrolling strip under the hero
+  marquee: ['QuantX', 'DevSinc', 'Systems Limited', 'NETSOL', 'FAST-NUCES', 'Python', 'FastAPI', 'Three.js', 'CUDA', 'OpenCV', 'LangChain', 'AWS', 'Docker'],
+
+  // start / end are 'YYYY-MM'. end: null = no end date on the résumé.
   experience: [
-    { role: 'Lead AI Engineer', company: 'QuantX', dates: 'Dec 2025 — Present', description: 'Dataset creation and curation for AI benchmarking, including OS-World generation and multimodal preprocessing and validation.' },
-    { role: 'Software Engineer · AI/ML', company: 'DevSinc', dates: 'Sep 2023 — Nov 2025', description: 'GenAI review analytics, multithreaded data ingestion, and evaluation datasets for ambiguous and adversarial inputs.' },
-    { role: 'Associate Software Engineer', company: 'Systems Limited', dates: 'May 2022 — Aug 2023', description: 'Document intelligence workflows for extraction, classification, and summarization, with NLP experimentation and evaluation.' },
-    { role: 'Junior Software Engineer', company: 'NETSOL Technologies', dates: 'Aug 2021 — May 2022', description: 'Computer vision pipelines for classroom attention monitoring, facial features, head pose, and eye movement.' }
+    {
+      company: 'QuantX', role: 'Lead AI Engineer', dates: 'Sep 2025', start: '2025-09', end: null,
+      points: [
+        'Built evaluation datasets now used as a base accuracy benchmark for upcoming SOTA models.',
+        'Designed pipelines for cleaning, normalization, annotation and validation.',
+        'Generated OS-World datasets to evaluate vision-language models on environment tasks.'
+      ]
+    },
+    {
+      company: 'DevSinc', role: 'Software Engineer, AI/ML', dates: 'Sep 2024 – Nov 2025', start: '2024-09', end: '2025-11',
+      points: [
+        'GenAI review analytics platform for patient feedback across 200+ clinics.',
+        'Multi-threaded ingestion with automated scheduling for high-volume data.',
+        'Adversarial and edge-case eval sets, RLHF-style workflows to catch hallucinations.'
+      ]
+    },
+    {
+      company: 'Systems Limited', role: 'Associate Software Engineer', dates: 'May 2023 – Aug 2024', start: '2023-05', end: '2024-08',
+      points: [
+        'Document intelligence platform: extraction, classification and summarization.',
+        'NLP experiments, preprocessing pipelines and model evaluation with the ML team.'
+      ]
+    },
+    {
+      company: 'NETSOL Technologies', role: 'Junior Software Engineer', dates: 'Aug 2023 – May 2024', start: '2023-08', end: '2024-05',
+      points: [
+        'Image and video pipelines for a classroom attention monitoring system.',
+        'Real-time detection of facial features, head pose and eye movement.'
+      ]
+    }
   ],
+
+  // Featured projects. visual: 'stageai' or 'ezdrive' (drawn in app.js).
   projects: [
-    { id: 'helpdesk', title: 'HelpDesk Agent', category: 'Applied AI', eyebrow: 'KNOWLEDGE-GROUNDED SUPPORT', description: 'A support agent that answers with sources, looks up orders, and knows when to hand over to a person.', tags: ['LangGraph', 'RAG', 'Ollama', 'pgvector'], visual: 'chat', color: 'blue', challenge: 'Make customer support useful without allowing the assistant to invent store policies.', approach: 'Hybrid retrieval combines semantic and keyword search with cross-encoder reranking. Quote-first generation is checked against source documents; uncertain answers trigger human handoff.', result: 'A local storefront and team inbox with order lookup, streaming replies, tickets, and HubSpot synchronization. Included evaluation sets are development benchmarks, not production accuracy claims.', links: [] },
-    { id: 'invoicelens', title: 'InvoiceLens', category: 'Applied AI', eyebrow: 'DOCUMENT INTELLIGENCE', description: 'Turn invoices into structured data, with source-level inspection and arithmetic checks built in.', tags: ['Python', 'FastAPI', 'OCR', 'PyMuPDF'], visual: 'invoice', color: 'violet', challenge: 'Extract invoice data across changing layouts while keeping the result easy to verify.', approach: 'Groups words by geometry, detects amount columns, reconstructs charge lines, and reconciles totals using deterministic rules. Local Tesseract handles scanned documents.', result: 'A review workspace with source coordinates, review flags, and JSON/CSV exports. This MVP uses synthetic development fixtures; independent real-world accuracy evaluation is still pending.', links: [] },
-    { id: 'leadflow', title: 'LeadFlow', category: 'Applied AI', eyebrow: 'RESEARCH WITH HUMAN REVIEW', description: 'Company discovery, evidence-backed research, and outreach drafts in one review workspace.', tags: ['LangGraph', 'Gemini', 'FastAPI', 'SQLite'], visual: 'flow', color: 'mint', challenge: 'Bring lead research and draft review into a traceable workflow.', approach: 'A LangGraph flow researches companies, summarizes evidence, and prepares personalized drafts. A persistent approval queue keeps edits and decisions visible.', result: 'A local-first dashboard with discovery, filtering, evidence review, editable drafts, and scheduled research. Email sending is not implemented; sent states are simulated.', links: [] },
-    { id: 'snappy', title: 'Snappy', category: 'Computer Vision', eyebrow: 'REAL-TIME FACE FILTERS', description: 'An expressive webcam playground powered by face landmarks and responsive visual effects.', tags: ['OpenCV', 'MediaPipe', 'Python'], visual: 'face', color: 'pink', challenge: 'Keep visual overlays aligned as a person moves and tilts their head.', approach: 'MediaPipe face landmarks drive scale and rotation. OpenCV handles affine transformations, alpha blending, and procedural effects.', result: 'A local desktop application with wearable, animated, distortion, and expression-reactive filters. Keyboard controls switch effects and save screenshots.', links: [{label: 'View repository', url: 'https://github.com/Kaf-Abbas-10/Snappy'}] },
-    { id: 'mnist-cuda', title: 'Neural networks, accelerated', category: 'GPU & HPC', eyebrow: 'MNIST · CUDA OPTIMIZATION', description: 'From serial CPU training to GPU kernels, with deliberate improvements to memory and execution.', tags: ['CUDA', 'C/C++', 'Shared memory'], visual: 'gpu', color: 'navy', challenge: 'Move neural-network training from a serial CPU baseline to efficient GPU execution.', approach: 'Implements GPU forward and backward passes and loss computation, then introduces batch processing, shared memory, and coalesced memory access.', result: 'Progressive implementations for comparison on an NVIDIA RTX 3080. No unverified speedup is claimed.', links: [{label: 'View repository', url: 'https://github.com/Kaf-Abbas-10/MNIST-CUDA-Optimization'}] },
-    { id: 'stageai', title: 'StageAI', category: 'Computer Vision', eyebrow: 'INTERACTIVE 3D ROOM STUDIO', description: 'A photo-guided room editor with editable geometry, furniture tools, and portable GLB scenes.', tags: ['Three.js', 'Python', 'FastAPI', '3D'], visual: 'room', color: 'sand', challenge: 'Turn room photographs and imported scenes into an accessible editing workflow.', approach: 'Guided floor selection uses a projective transform to create a textured room shell. The editor supports individual meshes, transforms, persistence, and GLB import/export.', result: 'The guided editor works locally. WorldBuilder AI reconstruction requires compatible Linux hardware and sufficient VRAM; full inference has not been verified on this machine.', links: [] },
-    { id: 'parallel-contraction', title: 'Parallel quantum contraction', category: 'GPU & HPC', eyebrow: 'TENSOR COMPUTING', description: 'GPU-accelerated tensor contraction for quantum circuit simulation.', tags: ['CUDA', 'Tensors', 'Matrix multiplication'], visual: 'gpu', color: 'violet', challenge: 'Parallelize high-dimensional tensor operations used in quantum circuit simulation.', approach: 'Flattens tensors into matrices for CUDA matrix multiplication and compares thread-block configurations, including 16 × 16 and 32 × 32.', result: 'Implementation details are described in my résumé. The linked repository currently has a mismatched MNIST README, so benchmark claims are omitted.', links: [{label: 'View repository', url: 'https://github.com/Kaf-Abbas-10/Parallel-Contraction'}] },
-    { id: 'easydrive', title: 'EasyDRIVE', category: 'GPU & HPC', eyebrow: 'GPU FRAME PROCESSING', description: 'Region-based frame processing with progressive CUDA memory optimizations.', tags: ['CUDA', 'Shared memory', 'Video processing'], visual: 'flow', color: 'blue', challenge: 'Reduce redundant computation and memory traffic in a frame-processing workload.', approach: 'Partitions frames into halo, core, and remaining regions. Successive GPU versions add shared and constant memory and improve access patterns to avoid bank conflicts.', result: 'A staged optimization project documented in my résumé, with benchmarking at each implementation step.', links: [] },
-    { id: 'opencl-edges', title: 'Parallel edge detection', category: 'GPU & HPC', eyebrow: 'IMAGE PROCESSING · OPENCL', description: 'Sobel-like edge detection with tiled GPU processing and correctness checks.', tags: ['OpenCL', 'GPU', 'Benchmarking'], visual: 'face', color: 'mint', challenge: 'Accelerate a classic image-processing operation while retaining a correctness baseline.', approach: 'Uses constant memory and shared-memory tiling, alongside CPU-versus-GPU validation and benchmarking.', result: 'An OpenCL optimization project documented in my résumé. Detailed benchmark artifacts can be added when available.', links: [] }
+    {
+      id: 'stageai', title: 'StageAI', kicker: 'Photo-to-3D room design', dates: 'Nov – Dec 2026', visual: 'stageai',
+      summary: 'Upload a room photo, get an editable 3D room, then furnish it by chatting with an AI designer.',
+      points: [
+        'MoGe-2 depth and UperNet segmentation rebuild the empty room with photo textures.',
+        'AI furniture designer on Groq or Ollama, with a model catalogue.',
+        'Image-to-3D turns a furniture photo into a textured model placed in the room.',
+        'Move, rotate, resize, walkthrough and undo/redo.'
+      ],
+      tags: ['Python', 'FastAPI', 'Three.js'],
+      links: []
+    },
+    {
+      id: 'ezdrive', title: 'EZ-Drive', kicker: 'Night vision & glare reduction', dates: 'Oct 2025 – May 2026', visual: 'ezdrive',
+      summary: 'Finds oncoming headlights in night driving video and dims only the glare, so the road stays visible.',
+      points: [
+        'Headlight and glare-region detection on night-time video.',
+        'Capture, frame processing and reconstruction in OpenCV and C++.',
+        'CUDA and OpenMP parallelism for real-time speed.'
+      ],
+      tags: ['C++', 'OpenCV', 'CUDA'],
+      links: []
+    }
   ],
-  // These links are preserved but not displayed as projects until their content is verified.
-  unpublishedSources: [
-    'https://www.upwork.com/freelancers/kafa?p=2057236734503313408',
-    'https://www.upwork.com/freelancers/kafa?p=2063390990829268992',
-    'https://www.upwork.com/freelancers/kafa?p=2064813937835503616',
-    'https://www.upwork.com/freelancers/kafa?p=2063402445525901312'
+
+  // Small file-style cards under the projects. Set visible: false to hide one.
+  more: [
+    { title: 'Snappy', file: 'face_filters.py', text: 'Real-time face filters', url: 'https://github.com/Kaf-Abbas-10/Snappy', art: 'face' },
+    { title: 'MNIST CUDA', file: 'train.cu', text: 'CPU → GPU training', url: 'https://github.com/Kaf-Abbas-10/MNIST-CUDA-Optimization', art: 'grid' },
+    { title: 'Parallel Contraction', file: 'contract.cu', text: 'Tensor contraction on GPU', url: 'https://github.com/Kaf-Abbas-10/Parallel-Contraction', art: 'tensor' },
+    // Kept from the earlier site, hidden: not on the résumé and no public link.
+    { title: 'HelpDesk Agent', file: 'agent.py', text: 'Cited support answers', url: '', art: 'grid', visible: false },
+    { title: 'InvoiceLens', file: 'extract.py', text: 'Invoice extraction', url: '', art: 'grid', visible: false },
+    { title: 'LeadFlow', file: 'graph.py', text: 'Research + outreach drafts', url: '', art: 'grid', visible: false }
+  ],
+
+  skills: [
+    { group: 'AI & ML', items: ['LLMs', 'Generative AI', 'RAG', 'Prompt engineering', 'RLHF evaluation', 'VLM evaluation', 'TBench / OS-World', 'Embeddings', 'Dataset curation', 'Model calibration'] },
+    { group: 'Languages', items: ['Python', 'FastAPI', 'Flask', 'JavaScript', 'TypeScript', 'React', 'SQL'] },
+    { group: 'Data', items: ['PostgreSQL', 'MySQL', 'MongoDB', 'Vector databases', 'Large-scale pipelines', 'Multi-threading'] },
+    { group: 'Cloud & DevOps', items: ['AWS', 'Docker', 'CI/CD', 'Cron & automation', 'Monitoring & logging'] },
+    { group: 'Backend', items: ['REST APIs', 'Microservices', 'Real-time systems', 'Auth'] },
+    { group: 'Tools', items: ['Git', 'Bash', 'Postman', 'JIRA', 'LangChain'] }
   ]
 };
